@@ -678,6 +678,12 @@ body { margin: 0; background: #fff; }
 .mdr-feature__ttl { margin: 4px 0 10px; font-family: var(--mdr-serif); font-weight: 600; font-size: 20px; line-height: 1.7; letter-spacing: .08em; }
 .mdr-feature__txt { font-size: 14.5px; line-height: 1.95; }
 
+/* インタビュー：場面写真と3つの章 */
+.mdr-ivphoto { width: 100%; aspect-ratio: 5 / 2; object-fit: cover; object-position: 50% 30%; }
+.mdr-four--3 { grid-template-columns: repeat(3, 1fr); margin-top: 20px; }
+.mdr-sec--tint .mdr-four__item { background: #fff; }
+.mdr-card__photo--top { object-position: 50% 12%; }
+
 /* 理念の一文 */
 .mdr-credo { max-width: 860px; margin: 0 auto 40px; padding: 36px 24px; border-top: 1px solid var(--mdr-ink); border-bottom: 1px solid var(--mdr-ink); font-family: var(--mdr-serif); font-size: 24px; line-height: 1.9; letter-spacing: .1em; text-align: center; }
 
@@ -775,6 +781,8 @@ body { margin: 0; background: #fff; }
   .mdr-faq__acc summary::after { right: 18px; }
 
   .mdr-feature { grid-template-columns: 1fr; gap: 36px; }
+  .mdr-ivphoto { aspect-ratio: 3 / 2; }
+  .mdr-four--3 { grid-template-columns: 1fr; margin-top: 12px; }
   .mdr-credo { padding: 26px 8px; font-size: 18px; letter-spacing: .06em; }
   .mdr-notice { padding: 16px 18px; font-size: 14px; }
   .mdr-apply { grid-template-columns: 1fr; gap: 14px; }
@@ -848,7 +856,7 @@ body { margin: 0; background: #fff; }
         <img class="mdr-benefit__icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzNmViYSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjIyIiBmaWxsPSIjZTllZmZhIi8+PHBhdGggZD0iTTI0IDIwbDggMTIgOC0xMk0zMiAzMnYxNE0yNSAzNGgxNE0yNSA0MGgxNCIvPjwvc3ZnPg0K" alt="" width="64" height="64" loading="lazy">
         <div class="mdr-benefit__body">
           <h2 class="mdr-benefit__ttl">賞与（ボーナス）</h2>
-          <p class="mdr-benefit__txt">当クリニックでは、スタッフの頑張りや成果を正当に評価し、賞与を年2回（夏季・冬季）に支給しています。支給額はそれぞれ基本給の1.5ヶ月をベースとし、業績に応じて増減があります。また、毎月の売上に応じたインセンティブ制度を設けており、スタッフの努力次第で高額な報酬につながる仕組みとなっています。日々の成果がしっかりと反映されるため、モチベーションを高めながら働ける環境です。</p>
+          <p class="mdr-benefit__txt">当クリニックでは、スタッフの頑張りや成果を正当に評価し、賞与を年1回支給しています。支給額は業績と評価に応じて変動します。また、毎月の売上に応じたインセンティブ制度を設けており、スタッフの努力次第で高額な報酬につながる仕組みとなっています。日々の成果がしっかりと反映されるため、モチベーションを高めながら働ける環境です。</p>
         </div>
       </li>
       <li class="mdr-benefit__item">

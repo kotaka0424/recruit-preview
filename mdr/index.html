@@ -722,6 +722,12 @@ body { margin: 0; background: #fff; }
 .mdr-feature__ttl { margin: 4px 0 10px; font-family: var(--mdr-serif); font-weight: 600; font-size: 20px; line-height: 1.7; letter-spacing: .08em; }
 .mdr-feature__txt { font-size: 14.5px; line-height: 1.95; }
 
+/* インタビュー：場面写真と3つの章 */
+.mdr-ivphoto { width: 100%; aspect-ratio: 5 / 2; object-fit: cover; object-position: 50% 30%; }
+.mdr-four--3 { grid-template-columns: repeat(3, 1fr); margin-top: 20px; }
+.mdr-sec--tint .mdr-four__item { background: #fff; }
+.mdr-card__photo--top { object-position: 50% 12%; }
+
 /* 理念の一文 */
 .mdr-credo { max-width: 860px; margin: 0 auto 40px; padding: 36px 24px; border-top: 1px solid var(--mdr-ink); border-bottom: 1px solid var(--mdr-ink); font-family: var(--mdr-serif); font-size: 24px; line-height: 1.9; letter-spacing: .1em; text-align: center; }
 
@@ -819,6 +825,8 @@ body { margin: 0; background: #fff; }
   .mdr-faq__acc summary::after { right: 18px; }
 
   .mdr-feature { grid-template-columns: 1fr; gap: 36px; }
+  .mdr-ivphoto { aspect-ratio: 3 / 2; }
+  .mdr-four--3 { grid-template-columns: 1fr; margin-top: 12px; }
   .mdr-credo { padding: 26px 8px; font-size: 18px; letter-spacing: .06em; }
   .mdr-notice { padding: 16px 18px; font-size: 14px; }
   .mdr-apply { grid-template-columns: 1fr; gap: 14px; }
