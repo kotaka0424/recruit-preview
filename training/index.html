@@ -626,6 +626,18 @@ body { margin: 0; background: #fff; }
 .mdr-card__txt { display: block; margin-top: 6px; font-size: 14px; line-height: 1.8; color: var(--mdr-sub); }
 .mdr-card__tag { display: inline-block; margin: 8px 6px 0 0; padding: 0 12px; border: 1px solid var(--mdr-blue-light); border-radius: 100px; font-size: 12.5px; line-height: 1.9; color: var(--mdr-blue-deep); background: #fff; }
 
+/* カードの写真枠に縦位置の立ち姿を置く：薄い青の面に写真の左端をぼかしてなじませ、番号を添える */
+.mdr-card__stage { position: relative; display: block; width: 100%; aspect-ratio: 3 / 2; overflow: hidden; background: linear-gradient(100deg, #dfe8f7 0%, #eef3fb 55%, #f6f8fc 100%); }
+.mdr-card__stage-fg {
+  position: absolute; top: -4%; right: 2%; height: 150% !important; width: auto; max-width: none !important;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 34%); mask-image: linear-gradient(90deg, transparent 0, #000 34%);
+}
+.mdr-card__stage-num {
+  position: absolute; left: 7%; bottom: 4%; z-index: 1;
+  font-family: var(--mdr-en); font-style: italic; font-size: 92px; line-height: 1; letter-spacing: .02em; color: #fff;
+  text-shadow: 0 2px 18px rgba(67, 110, 186, .25);
+}
+
 /* ---------- 福利厚生（アイコンカード） ---------- */
 .mdr-benefit { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .mdr-benefit__item { display: flex; gap: 24px; padding: 32px 32px 34px; background: #fff; border-top: 2px solid var(--mdr-blue-light); }
@@ -758,6 +770,7 @@ body { margin: 0; background: #fff; }
   .mdr-cards--4 .mdr-card__body::after { right: 10px; top: 24px; width: 12px; }
   .mdr-cards--4 .mdr-card__txt { display: none; }
 
+  .mdr-card__stage-num { font-size: 72px; }
   .mdr-benefit { grid-template-columns: 1fr; gap: 12px; }
   .mdr-benefit__item { gap: 16px; padding: 22px 18px 24px; }
   .mdr-benefit__icon { flex-basis: 48px; width: 48px; height: 48px; }
