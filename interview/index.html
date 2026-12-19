@@ -667,6 +667,24 @@ body { margin: 0; background: #fff; }
 .mdr-stat__num b { margin-right: 4px; font-size: 44px; font-weight: 500; letter-spacing: .02em; color: var(--mdr-blue); }
 .mdr-stat__note { margin-top: 8px; font-size: 12.5px; line-height: 1.8; color: var(--mdr-sub); }
 
+/* ---------- 採用トップ：数字で見る（濃い青の帯に大きな数字） ---------- */
+.mdr-nums { padding: 112px 24px 104px; background: linear-gradient(135deg, #2a4a86 0%, #436eba 100%); color: #fff; text-align: center; }
+.mdr-nums__inner { max-width: 1080px; margin: 0 auto; }
+.mdr-nums .mdr-head { margin-bottom: 48px; }
+.mdr-nums .mdr-head__en { color: #cfe2f7; }
+.mdr-nums .mdr-head__lead { margin-top: 16px; color: #e3ecfa; }
+.mdr-nums__list { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid rgba(255,255,255,.4); border-bottom: 1px solid rgba(255,255,255,.4); }
+.mdr-nums__item { display: flex; flex-direction: column; align-items: center; padding: 40px 12px 36px; }
+.mdr-nums__item + .mdr-nums__item { border-left: 1px solid rgba(255,255,255,.28); }
+.mdr-nums__label { font-size: 14px; line-height: 1.6; letter-spacing: .18em; color: #dbe7f8; }
+.mdr-nums__num { margin-top: 6px; font-family: var(--mdr-serif); font-size: 20px; line-height: 1.3; letter-spacing: .06em; white-space: nowrap; }
+.mdr-nums__num b { margin-right: 6px; font-size: 68px; font-weight: 500; letter-spacing: .01em; font-variant-numeric: tabular-nums; }
+.mdr-nums__note { margin-top: 8px; font-size: 12px; line-height: 1.6; color: #cfdcf2; }
+.mdr-nums__sub { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 40px; margin-top: 28px; font-size: 14px; line-height: 1.8; color: #e3ecfa; }
+.mdr-nums__sub span { margin-right: 10px; letter-spacing: .1em; }
+.mdr-nums__sub b { margin-right: 2px; font-family: var(--mdr-serif); font-size: 24px; font-weight: 500; color: #fff; }
+.mdr-nums__link { margin-top: 44px; }
+
 /* ---------- よくある質問（開閉式） ---------- */
 .mdr-faq__list--acc { gap: 10px; }
 .mdr-faq__acc { background: #fff; }
@@ -782,6 +800,20 @@ body { margin: 0; background: #fff; }
   .mdr-step__body { font-size: 14.5px; }
   .mdr-subhead { margin: 52px 0 20px; font-size: 21px; }
 
+  .mdr-nums { padding: 68px 20px 64px; }
+  .mdr-nums .mdr-head { margin-bottom: 32px; }
+  .mdr-nums__list { grid-template-columns: 1fr 1fr; }
+  .mdr-nums__item { padding: 26px 6px 24px; }
+  .mdr-nums__item + .mdr-nums__item { border-left: 0; }
+  .mdr-nums__item:nth-child(even) { border-left: 1px solid rgba(255,255,255,.28); }
+  .mdr-nums__item:nth-child(n+3) { border-top: 1px solid rgba(255,255,255,.28); }
+  .mdr-nums__label { font-size: 12.5px; letter-spacing: .08em; }
+  .mdr-nums__num { font-size: 15px; }
+  .mdr-nums__num b { margin-right: 3px; font-size: 44px; }
+  .mdr-nums__note { font-size: 11px; }
+  .mdr-nums__sub { gap: 4px 22px; margin-top: 22px; font-size: 13px; }
+  .mdr-nums__sub b { font-size: 20px; }
+  .mdr-nums__link { margin-top: 32px; }
   .mdr-stats { grid-template-columns: 1fr 1fr; gap: 10px; }
   .mdr-stat { padding: 22px 8px 20px; }
   .mdr-stat__icon { width: 44px; height: 44px; }
@@ -999,7 +1031,7 @@ body { margin: 0; background: #fff; }
       <a href="../message/">院長メッセージ</a>
       <a href="../benefits/">福利厚生</a>
       <a href="../training/">研修制度</a>
-      <a href="../data/">数字で見るクリニック</a>
+      <a href="../data/">数字で見る海老名皮フ科クリニック</a>
       <a href="../personality/">求める人物像</a>
       <a href="../interview/">スタッフインタビュー</a>
       <a href="../faq/">よくある質問</a>
@@ -1047,7 +1079,7 @@ body { margin: 0; background: #fff; }
   var targets = root.querySelectorAll(
     '.mdr-head, .mdr-split__photo, .mdr-split__text, .mdr-truth__text, .mdr-truth__key, .mdr-truth__note,' +
     '.mdr-four__item, .mdr-compare, .mdr-merit__item, .mdr-plastic__inner, .mdr-treat__box, .mdr-job,' +
-    '.mdr-check li, .mdr-flow__item, .mdr-income__item, .mdr-faq__item, .mdr-access .mdr-dl, .mdr-points__item, .mdr-day__item, .mdr-card, .mdr-benefit__item, .mdr-step, .mdr-stat, .mdr-feature__item, .mdr-apply__box, .mdr-lead, .mdr-credo, .mdr-faq__acc'
+    '.mdr-check li, .mdr-flow__item, .mdr-income__item, .mdr-faq__item, .mdr-access .mdr-dl, .mdr-points__item, .mdr-day__item, .mdr-card, .mdr-benefit__item, .mdr-step, .mdr-stat, .mdr-feature__item, .mdr-apply__box, .mdr-lead, .mdr-credo, .mdr-faq__acc, .mdr-nums__list, .mdr-nums__sub'
   );
   root.classList.add('mdr-js');
   var io = new IntersectionObserver(function (entries) {
@@ -1063,6 +1095,35 @@ body { margin: 0; background: #fff; }
       if (r.top < window.innerHeight) el.classList.add('is-in');
     });
   }, 1500);
+})();
+
+(function () {
+  // Count up the big figures when they scroll into view. Without JS the final values are already in the HTML.
+  var els = document.querySelectorAll('.mdr-page [data-count]');
+  if (!els.length || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  function run(el) {
+    var raw = el.getAttribute('data-count');
+    var end = parseFloat(raw);
+    var dec = (raw.split('.')[1] || '').length;
+    var t0 = null;
+    var dur = 1400;
+    function step(t) {
+      if (t0 === null) t0 = t;
+      var p = Math.min(1, (t - t0) / dur);
+      var e = 1 - Math.pow(1 - p, 3);
+      el.textContent = (end * e).toFixed(dec);
+      if (p < 1) window.requestAnimationFrame(step); else el.textContent = raw;
+    }
+    el.textContent = (0).toFixed(dec);
+    window.requestAnimationFrame(step);
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { io.unobserve(en.target); run(en.target); }
+    });
+  }, { threshold: 0.6 });
+  Array.prototype.forEach.call(els, function (el) { io.observe(el); });
 })();
 
 </script>
