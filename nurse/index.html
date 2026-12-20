@@ -915,6 +915,29 @@ body { margin: 0; background: #fff; }
   .mdr-hero .mdr-btn { min-height: 50px; }
 }
 
+/* ---------- 採用トップのファーストビュー（mdr-hero--top） ---------- */
+/* スマホ: キャッチコピーを2行に収める（1行目が16文字） */
+@media (max-width: 767px) {
+  .mdr-hero--top .mdr-hero__title { font-size: clamp(18px, 5.6vw, 26px); letter-spacing: .02em; }
+}
+/* PC: 文字が顔にかからないようにする。
+   写真（1450x900）は医師の髪の上端が約13.9%、いちばん低い顎（左のスタッフ）が約58.3%の位置。
+   写真を最大7.4vwだけ上へずらして顔を上に寄せ、文字のかたまりを詰めて顎より下に置く。
+   28.8vw = 幅いっぱいに表示したときの顎の位置（0.583 x 0.6207 - 0.074）。
+   148px = 顎との間隔14 + ラベル44 + コピー下の余白26 + ボタン64 */
+@media (min-width: 768px) {
+  .mdr-hero--top {
+    --mdr-top-fs: clamp(30px, min(3.1vw, 5.6vh), 46px);
+    --mdr-top-pb: clamp(28px, 5vh, 56px);
+    --mdr-top-minh: calc(28.8vw + 148px + 3 * var(--mdr-top-fs) + var(--mdr-top-pb));
+    min-height: max(600px, var(--mdr-top-minh)); max-height: max(860px, var(--mdr-top-minh));
+  }
+  .mdr-hero--top .mdr-hero__media img { object-position: 50% 22%; object-position: 50% max(-7.4vw, 100%); }
+  .mdr-hero--top .mdr-hero__body { padding-bottom: var(--mdr-top-pb); }
+  .mdr-hero--top .mdr-hero__label { margin-bottom: 10px; }
+  .mdr-hero--top .mdr-hero__title { margin-bottom: 26px; font-size: var(--mdr-top-fs); line-height: 1.5; }
+}
+
 </style>
 </head>
 <body>
