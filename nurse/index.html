@@ -12,7 +12,7 @@
   "@type": "JobPosting",
   "title": "看護師（正社員）",
   "description": "<p>神奈川県海老名市の皮膚科・美容皮膚科、海老名皮フ科クリニックの常勤看護師（正社員）の求人です。皮膚科や美容皮膚科がはじめての方でも、基礎から学べます。</p><p><strong>業務内容</strong></p><ul><li>皮膚科の処置、診察介助</li><li>美容医療の案内、施術（美容外科手術は行っていません）</li></ul><p><strong>応募資格</strong></p><ul><li>看護師・准看護師の資格をお持ちの方</li><li>経験不問、学歴不問</li></ul><p><strong>勤務条件</strong></p><ul><li>勤務時間：9:30〜19:00（1日8時間勤務）</li><li>休日：週休2日制、夏季休暇、年末年始休暇（休診日：日曜・祝日）</li><li>給与：月給30万円〜42万円（基本給26万円〜、インセンティブ給4万円程度〜。業績に応じて変動）</li><li>年収例（入職3年目・26歳・経験5年で入職の場合）：5,190,948円</li><li>試用期間あり</li></ul><p><strong>待遇</strong></p><ul><li>雇用保険・労災保険・健康保険・厚生年金</li><li>通勤手当（公共交通機関のみ）</li><li>定年制・再雇用あり（一律60歳）</li></ul>",
-  "datePosted": "2026-12-20",
+  "datePosted": "2026-12-21",
   "employmentType": "FULL_TIME",
   "identifier": {
     "@type": "PropertyValue",
@@ -885,6 +885,18 @@ body { margin: 0; background: #fff; }
   .mdr-footer__nav { grid-template-columns: 1fr 1fr; margin-top: 32px; padding-top: 24px; }
 }
 
+/* ヘッダーのロゴ横「採用サイト」をスマホ幅でも表示（960px以下はメニューが開閉式になり余白がある） */
+@media (max-width: 960px) {
+  .mdr-header__logo { gap: 10px; }
+  .mdr-header__sub { display: block; padding-left: 10px; font-size: 11px; letter-spacing: .08em; white-space: nowrap; }
+}
+@media (max-width: 359px) {
+  .mdr-header__logo img { width: 150px; }
+}
+
+/* 募集要項の中のリンク */
+.mdr-dl__link { margin-top: 6px; }
+
 </style>
 </head>
 <body>
@@ -1142,6 +1154,13 @@ body { margin: 0; background: #fff; }
         <div class="mdr-dl__row">
           <dt>試用期間</dt>
           <dd>あり</dd>
+        </div>
+        <div class="mdr-dl__row">
+          <dt>研修制度</dt>
+          <dd>
+            あり
+            <p class="mdr-dl__link"><a class="mdr-textlink" href="../training/#nurse">看護師の研修制度を見る</a></p>
+          </dd>
         </div>
         <div class="mdr-dl__row">
           <dt>勤務待遇</dt>

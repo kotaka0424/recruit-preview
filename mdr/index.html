@@ -12,7 +12,7 @@
   "@type": "JobPosting",
   "title": "皮膚科医師（常勤）",
   "description": "<p>神奈川県海老名市の海老名皮フ科クリニック（海老名駅徒歩3〜5分）の常勤医師の求人です。一般皮膚科・小児皮膚科・美容皮膚科の外来診療を担当していただきます。電子カルテには専属クラークが付き、処置や美容施術はすべて看護師が対応するため、診察と処方に集中できます。</p><p><strong>応募資格</strong></p><ul><li>皮膚科専門医、もしくはそれに準ずる経験をお持ちの方</li><li>形成外科専門医の方（皮膚科診療ができるようになるまで当院が支援します）</li><li>後期研修医の方もご相談ください</li></ul><p><strong>勤務条件</strong></p><ul><li>勤務日数：週3日／週3.5日（平日3日＋土曜日の半日）／週4日（土曜日の勤務は必須）</li><li>年収：週3日 1,400〜1,500万円、週4日 1,800〜2,000万円（年俸制・経験に応じて決定）</li><li>勤務時間：9:45〜19:15（所定労働時間8時間／休憩90分）</li><li>休日：日曜日・祝祭日</li><li>オンコール対応・当直・早番・遅番はありません</li></ul><p><strong>福利厚生</strong></p><ul><li>社会保険完備、企業年金制度あり（福祉はぐくみ企業年金基金）</li><li>自動車通勤可、ロマンスカー通勤可（新宿駅から海老名駅まで指定席で37分。ロマンスカー代も実費支給）</li></ul><p>開業の相談もできます。選考中のクリニック見学も可能です。</p>",
-  "datePosted": "2026-12-20",
+  "datePosted": "2026-12-21",
   "employmentType": "FULL_TIME",
   "identifier": {
     "@type": "PropertyValue",
@@ -881,6 +881,18 @@ body { margin: 0; background: #fff; }
   .mdr-doc p, .mdr-doc li { font-size: 14.5px; }
   .mdr-footer__nav { grid-template-columns: 1fr 1fr; margin-top: 32px; padding-top: 24px; }
 }
+
+/* ヘッダーのロゴ横「採用サイト」をスマホ幅でも表示（960px以下はメニューが開閉式になり余白がある） */
+@media (max-width: 960px) {
+  .mdr-header__logo { gap: 10px; }
+  .mdr-header__sub { display: block; padding-left: 10px; font-size: 11px; letter-spacing: .08em; white-space: nowrap; }
+}
+@media (max-width: 359px) {
+  .mdr-header__logo img { width: 150px; }
+}
+
+/* 募集要項の中のリンク */
+.mdr-dl__link { margin-top: 6px; }
 
 </style>
 </head>

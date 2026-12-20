@@ -12,7 +12,7 @@
   "@type": "JobPosting",
   "title": "皮膚科医師（非常勤）",
   "description": "<p>神奈川県海老名市の海老名皮フ科クリニック（海老名駅徒歩3〜5分）の非常勤医師の求人です。外来診療を担当していただきます。処置はすべて看護師が対応するため、診察と処方に集中できます。</p><p><strong>応募資格</strong></p><ul><li>皮膚科専門医、もしくはそれに準ずる経験をお持ちの方</li><li>形成外科専門医の方</li></ul><p><strong>勤務条件</strong></p><ul><li>勤務曜日：金曜日（終日）または土曜日（終日）。祝日の勤務はありません。開始時期は応相談</li><li>勤務時間：10:00〜18:30（休憩120分）</li><li>給与：終日13万円〜（時給2万円換算）。交通費は別途、実費を支給</li><li>診療体制：平日は2〜3診体制、土曜日は3〜4診体制。紙カルテ・電子カルテ（クラーク付き）</li></ul><p><strong>その他</strong></p><ul><li>自動車通勤可、ロマンスカー通勤可（新宿駅から海老名駅まで指定席で37分。ロマンスカー代も実費支給）</li><li>選考中のクリニック見学も可能です</li></ul>",
-  "datePosted": "2026-12-20",
+  "datePosted": "2026-12-21",
   "employmentType": "PART_TIME",
   "identifier": {
     "@type": "PropertyValue",
@@ -880,6 +880,18 @@ body { margin: 0; background: #fff; }
   .mdr-doc p, .mdr-doc li { font-size: 14.5px; }
   .mdr-footer__nav { grid-template-columns: 1fr 1fr; margin-top: 32px; padding-top: 24px; }
 }
+
+/* ヘッダーのロゴ横「採用サイト」をスマホ幅でも表示（960px以下はメニューが開閉式になり余白がある） */
+@media (max-width: 960px) {
+  .mdr-header__logo { gap: 10px; }
+  .mdr-header__sub { display: block; padding-left: 10px; font-size: 11px; letter-spacing: .08em; white-space: nowrap; }
+}
+@media (max-width: 359px) {
+  .mdr-header__logo img { width: 150px; }
+}
+
+/* 募集要項の中のリンク */
+.mdr-dl__link { margin-top: 6px; }
 
 </style>
 </head>

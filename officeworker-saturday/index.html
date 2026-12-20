@@ -12,7 +12,7 @@
   "@type": "JobPosting",
   "title": "医療事務・看護助手（パート・土曜のみ）",
   "description": "<p>神奈川県海老名市の海老名皮フ科クリニックの医療事務・看護助手（パートタイム・土曜のみ）の求人です。医療事務の経験をお持ちの方を募集しています。</p><p><strong>業務内容</strong></p><ul><li>受付、レセプト業務、看護助手、清掃など</li></ul><p><strong>応募資格</strong></p><ul><li>医療事務経験者の方</li></ul><p><strong>勤務条件</strong></p><ul><li>勤務日：毎週土曜日</li><li>勤務時間：9:30〜19:20のうち8時間</li><li>給与：時給1,500円〜1,800円（当院規定により優遇）</li><li>昇給あり、試用期間あり（給与同額）</li><li>交通費支給、勤務貢献手当あり</li><li>雇用期間：当初6カ月契約、その後契約延長あり。正社員登用の場合あり</li></ul>",
-  "datePosted": "2026-12-20",
+  "datePosted": "2026-12-21",
   "employmentType": "PART_TIME",
   "identifier": {
     "@type": "PropertyValue",
@@ -881,6 +881,18 @@ body { margin: 0; background: #fff; }
   .mdr-doc p, .mdr-doc li { font-size: 14.5px; }
   .mdr-footer__nav { grid-template-columns: 1fr 1fr; margin-top: 32px; padding-top: 24px; }
 }
+
+/* ヘッダーのロゴ横「採用サイト」をスマホ幅でも表示（960px以下はメニューが開閉式になり余白がある） */
+@media (max-width: 960px) {
+  .mdr-header__logo { gap: 10px; }
+  .mdr-header__sub { display: block; padding-left: 10px; font-size: 11px; letter-spacing: .08em; white-space: nowrap; }
+}
+@media (max-width: 359px) {
+  .mdr-header__logo img { width: 150px; }
+}
+
+/* 募集要項の中のリンク */
+.mdr-dl__link { margin-top: 6px; }
 
 </style>
 </head>

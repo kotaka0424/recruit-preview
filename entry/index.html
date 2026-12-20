@@ -838,6 +838,18 @@ body { margin: 0; background: #fff; }
   .mdr-footer__nav { grid-template-columns: 1fr 1fr; margin-top: 32px; padding-top: 24px; }
 }
 
+/* ヘッダーのロゴ横「採用サイト」をスマホ幅でも表示（960px以下はメニューが開閉式になり余白がある） */
+@media (max-width: 960px) {
+  .mdr-header__logo { gap: 10px; }
+  .mdr-header__sub { display: block; padding-left: 10px; font-size: 11px; letter-spacing: .08em; white-space: nowrap; }
+}
+@media (max-width: 359px) {
+  .mdr-header__logo img { width: 150px; }
+}
+
+/* 募集要項の中のリンク */
+.mdr-dl__link { margin-top: 6px; }
+
 </style>
 </head>
 <body>
