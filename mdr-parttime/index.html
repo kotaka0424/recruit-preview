@@ -934,6 +934,15 @@ body { margin: 0; background: #fff; }
   .mdr-hero--top .mdr-hero__title { margin-bottom: 26px; font-size: var(--mdr-top-fs); line-height: 1.5; }
 }
 
+/* ---------- 採用トップ「求める人物像」: イラストを少し小さく見せる（mdr-feature--illust） ---------- */
+/* カードの幅は変えずにイラストだけ縮め、番号と見出しを中央にそろえる */
+.mdr-feature--illust .mdr-feature__item { text-align: center; }
+.mdr-feature--illust .mdr-feature__photo { display: block; width: 82%; margin-inline: auto; }
+@media (max-width: 767px) {
+  .mdr-feature--illust { gap: 30px; }
+  .mdr-feature--illust .mdr-feature__photo { width: 76%; }
+}
+
 </style>
 </head>
 <body>
