@@ -739,10 +739,17 @@ body { margin: 0; background: #fff; }
 .mdr-doc ul { margin-top: .6em; }
 
 /* フッターのサイト内リンク */
-.mdr-footer__nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px 24px; margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--mdr-line); }
-.mdr-footer__nav a { font-size: 14px; line-height: 2; }
-.mdr-footer__nav a:hover { color: var(--mdr-blue); }
-.mdr-footer__navttl { grid-column: 1 / -1; font-family: var(--mdr-en); font-style: italic; font-size: 18px; line-height: 1.6; color: var(--mdr-blue-light); }
+/* フッターのページ一覧: 4つのまとまりに分けて見出しを付ける。採用トップと個人情報は最下段の帯に置く */
+.mdr-footer__nav { display: grid; grid-template-columns: 1fr 1.45fr 1fr 1fr; gap: 32px 32px; margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--mdr-line); }
+.mdr-footer__colttl { margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--mdr-blue-light); font-family: var(--mdr-serif); font-weight: 600; font-size: 15px; line-height: 1.6; letter-spacing: .12em; color: var(--mdr-blue-deep); }
+.mdr-footer__list { margin: 0; padding: 0; list-style: none; }
+.mdr-footer__list li { margin: 0; padding: 0; }
+.mdr-footer__list a { display: block; padding: 5px 0; font-size: 14px; line-height: 1.7; }
+.mdr-footer__list a:hover, .mdr-footer__sub a:hover { color: var(--mdr-blue); }
+.mdr-footer__nb { white-space: nowrap; }
+.mdr-footer__bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--mdr-line); }
+.mdr-footer__sub { display: flex; flex-wrap: wrap; gap: 6px 28px; font-size: 12.5px; line-height: 1.8; }
+.mdr-footer__bottom .mdr-footer__copy { margin-top: 0; padding-top: 0; border-top: 0; text-align: right; }
 
 /* ---------- スマートフォン ---------- */
 @media (max-width: 767px) {
@@ -835,7 +842,12 @@ body { margin: 0; background: #fff; }
   .mdr-apply__box { padding: 28px 18px 30px; }
   .mdr-doc h2 { font-size: 18px; }
   .mdr-doc p, .mdr-doc li { font-size: 14.5px; }
-  .mdr-footer__nav { grid-template-columns: 1fr 1fr; margin-top: 32px; padding-top: 24px; }
+  .mdr-footer__nav { grid-template-columns: .85fr 1.15fr; gap: 28px 20px; margin-top: 32px; padding-top: 28px; }
+  .mdr-footer__colttl { font-size: 14.5px; }
+  .mdr-footer__list a { padding: 6px 0; }
+  .mdr-footer__bottom { display: block; margin-top: 32px; padding-top: 20px; text-align: center; }
+  .mdr-footer__sub { justify-content: center; }
+  .mdr-footer__bottom .mdr-footer__copy { margin-top: 14px; text-align: center; }
 }
 
 /* ヘッダーのロゴ横「採用サイト」をスマホ幅でも表示（960px以下はメニューが開閉式になり余白がある） */
@@ -898,6 +910,12 @@ body { margin: 0; background: #fff; }
 @media (max-width: 767px) {
   .mdr-feature--illust { gap: 30px; }
   .mdr-feature--illust .mdr-feature__photo { width: 76%; }
+}
+
+/* 幅のごく狭い端末（359px以下）: フッターの2列を等幅に戻し、長いリンク名は折り返しを許す */
+@media (max-width: 359px) {
+  .mdr-footer__nav { grid-template-columns: 1fr 1fr; gap: 28px 16px; }
+  .mdr-footer__nb { white-space: normal; }
 }
 
 </style>
@@ -1027,23 +1045,46 @@ body { margin: 0; background: #fff; }
       </div>
     </div>
     <nav class="mdr-footer__nav" aria-label="採用サイトのページ一覧">
-      <p class="mdr-footer__navttl">Recruit</p>
-      <a href="../">採用トップ</a>
-      <a href="../nurse/">看護師</a>
-      <a href="../officeworker/">医療事務</a>
-      <a href="../mdr/">医師</a>
-      <a href="../about/">クリニックについて</a>
-      <a href="../message/">院長メッセージ</a>
-      <a href="../benefits/">福利厚生</a>
-      <a href="../training/">研修制度</a>
-      <a href="../data/">数字で見る海老名皮フ科クリニック</a>
-      <a href="../personality/">求める人物像</a>
-      <a href="../interview/">スタッフインタビュー</a>
-      <a href="../faq/">よくある質問</a>
-      <a href="../entry/">見学・応募</a>
-      <a href="../privacy/">応募者の個人情報の取扱い</a>
+      <div class="mdr-footer__col">
+        <p class="mdr-footer__colttl">募集職種</p>
+        <ul class="mdr-footer__list">
+          <li><a href="../nurse/">看護師</a></li>
+          <li><a href="../officeworker/">医療事務</a></li>
+          <li><a href="../mdr/">医師</a></li>
+        </ul>
+      </div>
+      <div class="mdr-footer__col">
+        <p class="mdr-footer__colttl">クリニックを知る</p>
+        <ul class="mdr-footer__list">
+          <li><a href="../about/">クリニックについて</a></li>
+          <li><a href="../message/">院長メッセージ</a></li>
+          <li><a href="../interview/">スタッフインタビュー</a></li>
+          <li><a href="../data/">数字で見る<span class="mdr-footer__nb">海老名皮フ科クリニック</span></a></li>
+        </ul>
+      </div>
+      <div class="mdr-footer__col">
+        <p class="mdr-footer__colttl">働く環境</p>
+        <ul class="mdr-footer__list">
+          <li><a href="../benefits/">福利厚生</a></li>
+          <li><a href="../training/">研修制度</a></li>
+          <li><a href="../personality/">求める人物像</a></li>
+        </ul>
+      </div>
+      <div class="mdr-footer__col">
+        <p class="mdr-footer__colttl">応募する</p>
+        <ul class="mdr-footer__list">
+          <li><a href="../entry/">見学・応募</a></li>
+          <li><a href="../faq/">よくある質問</a></li>
+        </ul>
+      </div>
     </nav>
-    <p class="mdr-footer__copy">&copy; 海老名皮フ科クリニック All Rights Reserved.</p>
+    <div class="mdr-footer__bottom">
+      <p class="mdr-footer__sub">
+        <a href="../">採用トップ</a>
+        <a href="../privacy/">応募者の個人情報の取扱い</a>
+      </p>
+      <p class="mdr-footer__copy">&copy; 海老名皮フ科クリニック All Rights Reserved.</p>
+    </div>
   </div>
 </footer>
 
